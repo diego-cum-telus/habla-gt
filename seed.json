@@ -1,0 +1,50 @@
+[
+  {
+    "name": "May I help you?",
+    "detail": "¿En qué puedo ayudarle?",
+    "price": 0,
+    "zone": "Atención al cliente"
+  },
+  {
+    "name": "Where is the office?",
+    "detail": "¿Dónde está la oficina?",
+    "price": 0,
+    "zone": "Recepción"
+  },
+  {
+    "name": "I need assistance.",
+    "detail": "Necesito ayuda.",
+    "price": 0,
+    "zone": "Soporte"
+  },
+  {
+    "name": "Can you hold, please?",
+    "detail": "¿Puede esperar en línea?",
+    "price": 0,
+    "zone": "Llamadas"
+  },
+  {
+    "name": "What time do you open?",
+    "detail": "¿A qué hora abren?",
+    "price": 0,
+    "zone": "Comercio"
+  },
+  {
+    "name": "How much does it cost?",
+    "detail": "¿Cuánto cuesta?",
+    "price": 0,
+    "zone": "Ventas"
+  },
+  {
+    "name": "Thank you for calling.",
+    "detail": "Gracias por llamar.",
+    "price": 0,
+    "zone": "Llamadas"
+  },
+  {
+    "name": "Do you have a reservation?",
+    "detail": "¿Tiene una reservación?",
+    "price": 0,
+    "zone": "Hotelería"
+  }
+]

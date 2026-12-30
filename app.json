@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "slug": "habla-gt",
+    "name": "Habla",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.diegocumtelus.hablagt"
+    },
+    "android": {
+      "package": "com.diegocumtelus.hablagt",
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
